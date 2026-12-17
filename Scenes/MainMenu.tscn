@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://cha2xdr6uy2m7"]
+
+[ext_resource type="Texture2D" uid="uid://6emmph2j5wp8" path="res://Assets/Backgrounds/BackGround.png" id="1_853f1"]
+[ext_resource type="Texture2D" uid="uid://bx21f01pjaf7" path="res://Assets/Sprites/MillitaryShutLogo.png" id="2_8saeu"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_853f1"]
+font_size = 20
+
+[node name="MainMenu" type="Control" unique_id=539548570]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="BackgroundTexture" type="TextureRect" parent="." unique_id=641911088]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+texture = ExtResource("1_853f1")
+stretch_mode = 1
+
+[node name="StartButton" type="Button" parent="." unique_id=945027775]
+layout_mode = 0
+offset_left = 436.0
+offset_top = 382.0
+offset_right = 677.0
+offset_bottom = 441.0
+text = "Start
+"
+
+[node name="LeaveButton" type="Button" parent="." unique_id=312860490]
+layout_mode = 0
+offset_left = 17.0
+offset_top = 585.0
+offset_right = 203.0
+offset_bottom = 627.0
+text = "Leave
+"
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=456035047]
+layout_mode = 0
+offset_left = 371.0
+offset_top = 100.0
+offset_right = 749.0
+offset_bottom = 285.0
+texture = ExtResource("2_8saeu")
+
+[node name="Label" type="Label" parent="." unique_id=1296860312]
+layout_mode = 0
+offset_left = 1015.0
+offset_top = 610.0
+offset_right = 1145.0
+offset_bottom = 639.0
+text = "Early preview"
+label_settings = SubResource("LabelSettings_853f1")
